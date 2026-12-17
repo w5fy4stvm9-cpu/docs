@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [AsahiLinux](https://github.com/AsahiLinux) project's [docs](https://github.com/AsahiLinux/docs). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original CC-BY-3.0 license is kept unchanged.
+
 # Asahi Linux documentation repository
 This is the [Asahi Linux documentation](https://asahilinux.org/docs/) repository.
 
